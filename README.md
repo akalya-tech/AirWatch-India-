@@ -1,17 +1,17 @@
-# 🌍 AirWatch India
+# AirWatch India
 ### Air Quality Analysis and Forecast
 
-## 📌 About the Project
+## About the Project
 AirWatch India is an intelligent air quality monitoring and forecasting system designed to analyse air pollution levels across India and predict future Air Quality Index (AQI) levels using data analytics and machine learning.
 
-## 🎯 Objectives
+## Objectives
 - Monitor air quality across Indian cities.
 - Analyse air pollution data.
 - Predict future AQI levels.
 - Identify pollution trends.
 - Create awareness about air pollution.
 
-## ✨ Key Features
+## Key Features
 - Air Quality Monitoring
 - AQI Analysis
 - Air Pollution Prediction
@@ -19,7 +19,7 @@ AirWatch India is an intelligent air quality monitoring and forecasting system d
 - Location-Based Analysis
 - Health Recommendations
 
-## 🛠️ Technologies Used
+## Technologies Used
 - Python
 - Pandas & NumPy
 - Machine Learning
@@ -28,7 +28,7 @@ AirWatch India is an intelligent air quality monitoring and forecasting system d
 - HTML, CSS & JavaScript
 - Flask
 
-## 🌫️ Pollutants Analysed
+## Pollutants Analysed
 - PM2.5
 - PM10
 - CO
@@ -37,7 +37,7 @@ AirWatch India is an intelligent air quality monitoring and forecasting system d
 - O3
 - NH3
 
-## ⚙️ Working Process
+## Working Process
 1. Collect air quality data.
 2. Preprocess the dataset.
 3. Analyse pollution levels.
@@ -46,7 +46,7 @@ AirWatch India is an intelligent air quality monitoring and forecasting system d
 6. Predict future air quality.
 7. Display results through a dashboard.
 
-## 👨‍💻 Project Information
+## Project Information
 - **Project Name:** AirWatch India
 - **Domain:** Environmental Monitoring
 - **Technology:** Python & Machine Learning
@@ -54,4 +54,4 @@ AirWatch India is an intelligent air quality monitoring and forecasting system d
 
 ---
 
-🌍 **AirWatch India – Understand the Air. Predict the Future. Protect the Environment.**
+ **AirWatch India – Understand the Air. Predict the Future. Protect the Environment.**
